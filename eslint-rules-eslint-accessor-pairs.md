@@ -1,4 +1,7 @@
-[Home](Home) > [eslint rules](eslint-rules) > [eslint](eslint-rules-eslint)
+[Home](Home) >
+[eslint rules](eslint-rules) >
+[eslint](eslint-rules-eslint) >
+accessor-pairs
 
 ゲッター関数とセッター関数が対になるように強制する
 
