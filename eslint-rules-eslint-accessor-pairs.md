@@ -49,7 +49,7 @@ class FooClass {
 // セッターだけがあるクラス式
 const FooClass = class {
   set value(newValue) { console.log(newValue); }
-}
+};
 ```
 
 ```javascript
@@ -63,7 +63,7 @@ class FooClass {
 // セッターだけがあるクラス式
 const FooClass = class {
   set value(newValue) { console.log(newValue); }
-}
+};
 ```
 
 # 間違った例
@@ -71,7 +71,19 @@ const FooClass = class {
 ```javascript
 /* eslint accessor-pairs: "error" */
 
-// セッターだけがあるクラス宣言
+// セッターだけがあるオブジェクトリテラル
+var foo = {
+  set value(newValue) { this._value = newValue; },
+};
+```
+
+```javascript
+/* eslint accessor-pairs: ["error", { "setWithoutGet": false, "getWithoutSet": true }] */
+
+// ゲッターだけがあるアクセサー記述子
+Object.defineProperty(obj, "value", {
+  get() { return 42; },
+});
 ```
 
 # コンフィグ
