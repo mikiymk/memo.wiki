@@ -1,6 +1,5 @@
 [Home](Home) >
-[eslint rules](eslint-rules) >
-[eslint](eslint-rules-eslint) >
+[eslint](eslint) >
 accessor-pairs
 
 オブジェクトリテラル、プロパティ記述子、クラス宣言、クラス式で一つの識別子にセッターとゲッターをどちらも定義することを要求します。
