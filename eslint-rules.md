@@ -1,13 +1,14 @@
-[[Home]] > eslint rules
+[Home](Home) >
+eslint rules
 
-| package               | version | publish | npm                                         | github                                     | other                      |
-| --------------------- | ------- | ------- | ------------------------------------------- | ------------------------------------------ | -------------------------- |
+| package                       | version | publish | npm                                         | github                                     | other                      |
+| ----------------------------- | ------- | ------- | ------------------------------------------- | ------------------------------------------ | -------------------------- |
 | [eslint](eslint-rules-eslint) | 8.18.0  |         | [npm](https://www.npmjs.com/package/eslint) | [github](https://github.com/eslint/eslint) | [web](https://eslint.org/) |
 
 # plugins
 
-| package                                                                               | version  | publish    | npm                                                                         | github                                                                                            | other                                          |
-| ------------------------------------------------------------------------------------- | -------- | ---------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| package                                                                                | version  | publish    | npm                                                                         | github                                                                                            | other                                          |
+| -------------------------------------------------------------------------------------- | -------- | ---------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
 | [@babel/eslint-plugin](eslint-rules-plugin-@babel)                                     | 7.18.10  | 2022-08-02 | [npm](https://www.npmjs.com/package/@babel/eslint-plugin)                   | [github](https://github.com/babel/babel/tree/main/eslint/babel-eslint-plugin)                     |                                                |
 | [@brettz9/eslint-plugin](eslint-rules-plugin-@brettz9)                                 | 1.0.4    | 2021-11-03 | [npm](https://www.npmjs.com/package/@brettz9/eslint-plugin)                 | [github](https://github.com/brettz9/eslint-plugin)                                                |                                                |
 | [@graphql-eslint/eslint-plugin](eslint-rules-plugin-@graphql-eslint)                   | 3.10.7   | 2022-07-30 | [npm](https://www.npmjs.com/package/@graphql-eslint/eslint-plugin)          | [github](https://github.com/B2o5T/graphql-eslint)                                                 |                                                |
@@ -94,8 +95,8 @@
 
 # configs
 
-| package                                                             | version | publish    | npm                                                                | github                                                                                        | other                                                   |
-| ------------------------------------------------------------------- | ------- | ---------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| package                                                              | version | publish    | npm                                                                | github                                                                                        | other                                                   |
+| -------------------------------------------------------------------- | ------- | ---------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
 | [eslint-config-adjunct](eslint-rules-config-adjunct)                 | 4.11.2  | 2022-07-09 | [npm](https://www.npmjs.com/package/eslint-config-adjunct)         | [github](https://github.com/davidjbradshaw/eslint-config-adjunct)                             |                                                         |
 | [eslint-config-airbnb-base](eslint-rules-config-airbnb-base)         | 15.0.0  | 2021-11-09 | [npm](https://www.npmjs.com/package/eslint-config-airbnb-base)     | [github](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb-base) |                                                         |
 | [eslint-config-airbnb](eslint-rules-config-airbnb)                   | 19.0.4  | 2021-12-26 | [npm](https://www.npmjs.com/package/eslint-config-airbnb)          | [github](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb)      |                                                         |

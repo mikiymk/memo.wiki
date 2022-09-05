@@ -1,4 +1,6 @@
-[Home](Home) > [eslint rules](eslint-rules) > eslint
+[Home](Home) >
+[eslint rules](eslint-rules) >
+eslint
 
 latest version 8.18.0 published at 2022-06-18
 

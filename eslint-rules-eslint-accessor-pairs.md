@@ -27,13 +27,19 @@ accessor-pairs
 
 // セッターとゲッターのあるオブジェクトリテラル
 var foo = {
-  set value(newValue) { this._value = newValue; },
-  get value() { return this._value; },
+  set value(newValue) {
+    this._value = newValue;
+  },
+  get value() {
+    return this._value;
+  },
 };
 
 // ゲッターだけがあるアクセサー記述子
 Object.defineProperty(obj, "value", {
-  get() { return 42; },
+  get() {
+    return 42;
+  },
 });
 ```
 
@@ -42,13 +48,19 @@ Object.defineProperty(obj, "value", {
 
 // セッターとゲッターのあるクラス宣言
 class FooClass {
-  set value(newValue) { console.log(newValue); }
-  get value() { return 42; }
+  set value(newValue) {
+    console.log(newValue);
+  }
+  get value() {
+    return 42;
+  }
 }
 
 // セッターだけがあるクラス式
-const FooClass = class {
-  set value(newValue) { console.log(newValue); }
+var BarClass = class {
+  set value(newValue) {
+    console.log(newValue);
+  }
 };
 ```
 
@@ -57,12 +69,16 @@ const FooClass = class {
 
 // ゲッターだけがあるクラス宣言
 class FooClass {
-  get value() { return 42; }
+  get value() {
+    return 42;
+  }
 }
 
 // セッターだけがあるクラス式
-const FooClass = class {
-  set value(newValue) { console.log(newValue); }
+var BarClass = class {
+  set value(newValue) {
+    console.log(newValue);
+  }
 };
 ```
 
@@ -73,7 +89,9 @@ const FooClass = class {
 
 // セッターだけがあるオブジェクトリテラル
 var foo = {
-  set value(newValue) { this._value = newValue; },
+  set value(newValue) {
+    this._value = newValue;
+  },
 };
 ```
 
@@ -82,14 +100,16 @@ var foo = {
 
 // ゲッターだけがあるアクセサー記述子
 Object.defineProperty(obj, "value", {
-  get() { return 42; },
+  get() {
+    return 42;
+  },
 });
 ```
 
 # コンフィグ
 
-| extends      | value   |
-| ------------ | ------- |
+| extends        | value     |
+| -------------- | --------- |
 | `"eslint:all"` | `"error"` |
 
 # 参照リンク
