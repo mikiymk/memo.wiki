@@ -7,6 +7,8 @@ accessor-pairs
 
 # オプション
 
+一つのオブジェクトオプションがあります
+
 - `object`
   - `"setWithoutGet": boolean`
     デフォルト: `true`
@@ -29,28 +31,39 @@ var foo = {
   get value() { return this._value; },
 };
 
-// ゲッターだけがあるオブジェクトリテラル
-var foo = {
-  get value() { return 42; },
-};
-
-// セッターとゲッターのあるアクセサー記述子
+// ゲッターだけがあるアクセサー記述子
 Object.defineProperty(obj, "value", {
-  set(value) { console.log(value); },
   get() { return 42; },
 });
+```
+
+```javascript
+/* eslint accessor-pairs: ["error", { "setWithoutGet": false, "getWithoutSet": true }] */
+
+// セッターとゲッターのあるクラス宣言
+class FooClass {
+  set value(newValue) { console.log(newValue); }
+  get value() { return 42; }
+}
+
+// セッターだけがあるクラス式
+const FooClass = class {
+  set value(newValue) { console.log(newValue); }
+}
+```
+
+```javascript
+/* eslint accessor-pairs: ["error", { "enforceForClassMembers": false }] */
 
 // ゲッターだけがあるクラス宣言
 class FooClass {
   get value() { return 42; }
 }
 
-// セッターとゲッターのあるクラス式
-var FooClass = class {
-  set value(newValue) { this._value = newValue; }
-  get value() { return this._value; }
+// セッターだけがあるクラス式
+const FooClass = class {
+  set value(newValue) { console.log(newValue); }
 }
-
 ```
 
 # 間違った例
@@ -58,7 +71,7 @@ var FooClass = class {
 ```javascript
 /* eslint accessor-pairs: "error" */
 
-// Write sample code here
+// セッターだけがあるクラス宣言
 ```
 
 # コンフィグ
