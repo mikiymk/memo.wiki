@@ -37,7 +37,7 @@ var foo = [
 // 要素内で改行する
 var foo = [
   `aaa
-  bbb`
+  bbb`,
 ];
 ```
 
@@ -49,7 +49,7 @@ var foo = [1, 2];
 
 // 指定と同じかより多い要素数
 var foo = [
-  1, 2, 3, 4
+  1, 2, 3, 4,
 ];
 ```
 
@@ -57,7 +57,7 @@ var foo = [
 /* eslint array-bracket-newline: ["error", "always"] */
 
 var foo = [
-  1, 2, 3
+  1, 2, 3,
 ];
 ```
 
@@ -72,8 +72,10 @@ var foo = [1, 2, 3];
 
 // 改行しない
 var foo = [1, 2, 3];
+
+// 改行する
 var foo = [
-  1, 2, 3
+  1, 2, 3,
 ];
 ```
 
@@ -82,12 +84,56 @@ var foo = [
 ```javascript
 /* eslint array-bracket-newline: "error" */
 
-// セッターだけがあるオブジェクトリテラル
-var foo = {
-  set value(newValue) {
-    this._value = newValue;
-  },
-};
+// 要素内と要素間で改行しない
+var foo = [
+  1, 2, 3,
+];
+
+// 要素間で改行する
+var foo = [1,
+  2, 3];
+
+// 要素内で改行する
+var foo = [`aaa
+  bbb`];
+```
+
+```javascript
+/* eslint array-bracket-newline: ["error", { "multiline": false, "minItems": 4 }] */
+
+// 指定より少ない要素数
+var foo = [
+  1, 2,
+];
+
+// 指定と同じかより多い要素数
+var foo = [1, 2, 3, 4];
+```
+
+```javascript
+/* eslint array-bracket-newline: ["error", "always"] */
+
+var foo = [1, 2, 3];
+```
+
+```javascript
+/* eslint array-bracket-newline: ["error", "never"] */
+
+var foo = [
+  1, 2, 3,
+];
+```
+
+```javascript
+/* eslint array-bracket-newline: ["error", "consistent"] */
+
+// 開きかっこの後で改行しない
+var foo = [1, 2, 3,
+];
+
+// 開きかっこの後で改行する
+var foo = [
+  1, 2, 3];
 ```
 
 # コンフィグ
