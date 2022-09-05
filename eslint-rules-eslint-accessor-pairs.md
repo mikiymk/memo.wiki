@@ -3,27 +3,54 @@
 [eslint](eslint-rules-eslint) >
 accessor-pairs
 
-ゲッター関数とセッター関数が対になるように強制する
+オブジェクトリテラル、プロパティ記述子、クラス宣言、クラス式で一つの識別子にセッターとゲッターをどちらも定義することを要求します。
 
 # オプション
 
 - `object`
   - `"setWithoutGet": boolean`
     デフォルト: `true`
-    ゲッター関数のないセッター関数を禁止する
+    ゲッターのないセッターを禁止します。
   - `"getWithoutSet": boolean`
     デフォルト: `false`
-    セッター関数のないゲッター関数を禁止する
+    セッターのないゲッターを禁止します。
   - `"enforceForClassMembers": boolean`
     デフォルト: `true`
-    クラス宣言を検証する
+    クラス宣言、クラス式にこのルールを適用します。
 
 # 正しい例
 
 ```javascript
 /* eslint accessor-pairs: "error" */
 
-// Write sample code here
+// セッターとゲッターのあるオブジェクトリテラル
+var foo = {
+  set value(newValue) { this._value = newValue; },
+  get value() { return this._value; },
+};
+
+// ゲッターだけがあるオブジェクトリテラル
+var foo = {
+  get value() { return 42; },
+};
+
+// セッターとゲッターのあるアクセサー記述子
+Object.defineProperty(obj, "value", {
+  set(value) { console.log(value); },
+  get() { return 42; },
+});
+
+// ゲッターだけがあるクラス宣言
+class FooClass {
+  get value() { return 42; }
+}
+
+// セッターとゲッターのあるクラス式
+var FooClass = class {
+  set value(newValue) { this._value = newValue; }
+  get value() { return this._value; }
+}
+
 ```
 
 # 間違った例
