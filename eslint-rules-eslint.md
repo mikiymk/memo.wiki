@@ -89,6 +89,7 @@ latest version 8.18.0 published at 2022-06-18
 - [rule source](https://github.com/eslint/eslint/blob/main/lib/rules/array-bracket-newline.js)
 - [test source](https://github.com/eslint/eslint/blob/main/tests/lib/rules/array-bracket-newline.js)
 
+- [accessor-pairs](eslint-rules-eslint-accessor-pairs)
 - [array-bracket-newline](./eslint/array-bracket-newline.md)
 - [array-bracket-spacing](./eslint/array-bracket-spacing.md)
 - [array-callback-return](./eslint/array-callback-return.md)
