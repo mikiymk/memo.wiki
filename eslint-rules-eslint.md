@@ -58,7 +58,37 @@ latest version 8.18.0 published at 2022-06-18
 - [rule source](https://github.com/eslint/eslint/blob/main/lib/rules/accessor-pairs.js)
 - [test source](https://github.com/eslint/eslint/blob/main/tests/lib/rules/accessor-pairs.js)
 
-- [accessor-pairs](./eslint/accessor-pairs.md)
+## array-bracket-newline
+
+### オプション
+
+### エラーになる例
+
+```javascript
+/* eslint array-bracket-newline: "error" */
+
+// Write sample code here
+```
+
+### エラーにならない例
+
+```javascript
+/* eslint array-bracket-newline: "error" */
+
+// Write sample code here
+```
+
+### コンフィグの設定
+
+| extends      | value   |
+| ------------ | ------- |
+
+### 参照リンク
+
+- [official document](https://eslint.org/docs/latest/rules/array-bracket-newline)
+- [rule source](https://github.com/eslint/eslint/blob/main/lib/rules/array-bracket-newline.js)
+- [test source](https://github.com/eslint/eslint/blob/main/tests/lib/rules/array-bracket-newline.js)
+
 - [array-bracket-newline](./eslint/array-bracket-newline.md)
 - [array-bracket-spacing](./eslint/array-bracket-spacing.md)
 - [array-callback-return](./eslint/array-callback-return.md)
