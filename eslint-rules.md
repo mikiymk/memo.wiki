@@ -1,7 +1,5 @@
 [[Home]] > eslint rules
 
-# eslint-rules
-
 | package               | version | publish | npm                                         | github                                     | other                      |
 | --------------------- | ------- | ------- | ------------------------------------------- | ------------------------------------------ | -------------------------- |
 | [eslint](eslint-rules-eslint) | 8.18.0  |         | [npm](https://www.npmjs.com/package/eslint) | [github](https://github.com/eslint/eslint) | [web](https://eslint.org/) |
