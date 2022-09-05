@@ -13,6 +13,51 @@ latest version 8.18.0 published at 2022-06-18
 
 # ルール
 
+## accessor-pairs
+
+ゲッター関数とセッター関数が対になるように強制する
+
+### オプション
+
+- `object`
+  - `"setWithoutGet": boolean`
+    デフォルト: `true`
+    ゲッター関数のないセッター関数を禁止する
+  - `"getWithoutSet": boolean`
+    デフォルト: `false`
+    セッター関数のないゲッター関数を禁止する
+  - `"enforceForClassMembers": boolean`
+    デフォルト: `true`
+    クラス宣言を検証する
+
+### エラーになる例
+
+```javascript
+/* eslint accessor-pairs: "error" */
+
+// Write sample code here
+```
+
+### エラーにならない例
+
+```javascript
+/* eslint accessor-pairs: "error" */
+
+// Write sample code here
+```
+
+### コンフィグの設定
+
+| extends      | value   |
+| ------------ | ------- |
+| `"eslint:all"` | `"error"` |
+
+### 参照リンク
+
+- [official document](https://eslint.org/docs/latest/rules/accessor-pairs)
+- [rule source](https://github.com/eslint/eslint/blob/main/lib/rules/accessor-pairs.js)
+- [test source](https://github.com/eslint/eslint/blob/main/tests/lib/rules/accessor-pairs.js)
+
 - [accessor-pairs](./eslint/accessor-pairs.md)
 - [array-bracket-newline](./eslint/array-bracket-newline.md)
 - [array-bracket-spacing](./eslint/array-bracket-spacing.md)
