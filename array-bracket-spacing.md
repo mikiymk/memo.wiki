@@ -1,6 +1,6 @@
 [Home](Home) >
 [eslint](eslint) >
-array-bracket-newline
+array-bracket-spacing
 
 配列リテラルで開きかっこの後ろと閉じかっこの前に改行をつけることを要求します。
 
@@ -144,6 +144,6 @@ var foo = [
 
 # 参照リンク
 
-- [official document](https://eslint.org/docs/latest/rules/array-bracket-newline)
-- [rule source](https://github.com/eslint/eslint/blob/main/lib/rules/array-bracket-newline.js)
-- [test source](https://github.com/eslint/eslint/blob/main/tests/lib/rules/array-bracket-newline.js)
+- [official document](https://eslint.org/docs/latest/rules/array-bracket-spacing)
+- [rule source](https://github.com/eslint/eslint/blob/main/lib/rules/array-bracket-spacing.js)
+- [test source](https://github.com/eslint/eslint/blob/main/tests/lib/rules/array-bracket-spacing.js)
